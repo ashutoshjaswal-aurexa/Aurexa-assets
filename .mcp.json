@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "docs.vapi.ai": {
+      "type": "http",
+      "url": "https://docs.vapi.ai/_mcp/server"
+    }
+  }
+}
